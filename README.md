@@ -1,6 +1,6 @@
 # Attention Purity (AP) Decision Trees
 
-Code for the paper *Attention Purity: A Non-Parametric, Kernel-Smoothed Splitting Criterion for Decision Trees*. Paper submitted to *IEEE Transactions on Knowledge and Data Engineering" 
+Code for the paper "Attention Purity: A Non-Parametric, Kernel-Smoothed Splitting Criterion for Decision Trees". Paper submitted to *IEEE Transactions on Knowledge and Data Engineering* 
 
 Attention Purity scores a split attribute with a softmax-kernel estimate of label agreement. This repository contains the criterion (exact fast kernels and a class-balanced variant), a decision-tree implementation with several baseline criteria, a non-neural meta-learner for the kernel parameters, and the benchmark on OpenML-CC18.
 
